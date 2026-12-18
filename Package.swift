@@ -6,7 +6,7 @@ import PackageDescription
 
 let package = Package(
     name: "CuArSDK",
-    platforms: [.iOS(.v18)],
+    platforms: [.iOS("18.6")],
     products: [
         .library(name: "CuArSDK", targets: ["CuArSDK"]),
     ],
@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CuArSDKBinary",
-            url: "https://graffity-sdk-public.s3.ap-southeast-1.amazonaws.com/iOS/CuArSDK-0.1.0.xcframework.zip",
-            checksum: "7c050d60b03e159311d7374a43648eea967f6243e6c00fd41f50e321b38d88ac"
+            url: "https://graffity-sdk-public.s3.ap-southeast-1.amazonaws.com/iOS/CuArSDK-0.2.0.xcframework.zip",
+            checksum: "972fc7f10c47b3d07999ef03223b3afb98f3c6de4c22bf42149427f6fefb9dfc"
         ),
         .target(
             name: "CuArSDK",
